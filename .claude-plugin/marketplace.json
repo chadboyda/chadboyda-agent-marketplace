@@ -1,0 +1,19 @@
+{
+  "name": "chadboyda-agent-marketplace",
+  "version": "1.0.0",
+  "description": "Chad Boyda's Claude Code plugins and skills",
+  "owner": {
+    "name": "Chad Boyda",
+    "email": "me@chadboyda.com"
+  },
+  "plugins": [
+    {
+      "name": "iterm-worktree",
+      "description": "Git worktree management with iTerm2 integration for parallel feature development",
+      "version": "1.0.0",
+      "source": "./plugins/iterm-worktree",
+      "category": "development",
+      "keywords": ["git", "worktree", "iterm2", "terminal", "parallel-development"]
+    }
+  ]
+}

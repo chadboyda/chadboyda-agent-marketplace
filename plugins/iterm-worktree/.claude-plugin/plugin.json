@@ -1,0 +1,13 @@
+{
+  "name": "iterm-worktree",
+  "version": "1.0.0",
+  "description": "Git worktree management with iTerm2 integration",
+  "author": {
+    "name": "Chad Boyda",
+    "email": "me@chadboyda.com"
+  },
+  "homepage": "https://github.com/chadboyda/chadboyda-agent-marketplace",
+  "repository": "https://github.com/chadboyda/chadboyda-agent-marketplace",
+  "license": "MIT",
+  "keywords": ["git", "worktree", "iterm2", "terminal"]
+}
